@@ -1,1 +1,80 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Support for Focus Cycles for Mac."><title>Support | Focus Cycles</title><link rel="stylesheet" href="./styles.css"></head><body><header><nav class="nav wrap" aria-label="Primary"><a class="brand" href="./">Focus <span>Cycles</span></a><div class="links"><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a><a href="https://github.com/budhennekes/focus-cycles">Source</a></div></nav></header><main class="wrap hero" style="max-width:780px;padding-top:76px"><p class="eyebrow">Focus Cycles · Mac</p><h1 style="font-size:clamp(42px,6vw,66px)">A little help, then back to work.</h1><p class="lead">For Focus Cycles support or privacy questions, email <a href="mailto:bud@aboundlessworld.com">bud@aboundlessworld.com</a>.</p><h2 style="font-size:28px;margin-top:42px">Tell us what happened</h2><p>Include the app version, your macOS version, and the steps that caused the problem. A screenshot can help. Remove personal information first. Never send passwords or verification codes.</p><h2 style="font-size:28px;margin-top:42px">Plan → Focus → Review</h2><p>Choose your cycles and durations. Set a target, focus on the next action, then review what worked. Your session records stay on your Mac unless you export and share them.</p><h2 style="font-size:28px;margin-top:42px">Window controls</h2><p>Use the yellow window button or ⌘M to minimize. During a timer, use ⌘⇧M for Compact mode. Closing the window keeps the app running in the menu bar. Use ⌘Q to quit.</p><h2 style="font-size:28px;margin-top:42px">Recovery and saved history</h2><p>If a session needs saving, use Retry before starting another. If the app reopens with a recovery prompt, choose whether to resume. Do not delete app data while trying to recover a session.</p><h2 style="font-size:28px;margin-top:42px">Offline use</h2><p>The timer and local session records work without internet. Online scenery may be unavailable. Local sounds do not stream audio.</p><h2 style="font-size:28px;margin-top:42px">Image credits</h2><p>Photos: Unsplash. See the <a href="./privacy.html">privacy policy</a> for provider information and data handling.</p><p>Source code and issue tracker: <a href="https://github.com/budhennekes/focus-cycles">github.com/budhennekes/focus-cycles</a>.</p></main><footer class="wrap"><p>© 2026 Bud Hennekes · Focus Cycles for Mac</p><p><a href="./support.html">Support</a> · <a href="./privacy.html">Privacy</a></p></footer></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Support for Focus Cycles for Mac." />
+    <title>Support — Focus Cycles</title>
+    <link rel="icon" type="image/png" href="./assets/brand-mark.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav wrap" aria-label="Primary">
+        <a class="brand" href="./">
+          <img src="./assets/brand-mark.png" alt="" />
+          <span>Focus Cycles</span>
+        </a>
+        <div class="links">
+          <a href="./">Overview</a>
+          <a href="./support.html">Support</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="https://github.com/budhennekes/focus-cycles">GitHub</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="wrap doc-page">
+      <p class="eyebrow">Focus Cycles 2.0 · Support</p>
+      <h1>Help &amp; keyboard shortcuts.</h1>
+      <p>
+        Questions or bug reports: email
+        <a href="mailto:bud@aboundlessworld.com">bud@aboundlessworld.com</a> or open an issue on
+        <a href="https://github.com/budhennekes/focus-cycles/issues">GitHub</a>.
+      </p>
+
+      <h2>Opening an ad-hoc signed Mac build</h2>
+      <p>
+        Right-click <strong>Focus Cycles.app</strong> in Applications and select
+        <strong>Open</strong> once. If macOS refuses to open the download, run:
+      </p>
+      <pre>xattr -dr com.apple.quarantine "/Applications/Focus Cycles.app"</pre>
+
+      <h2>Mini Bar &amp; menu bar</h2>
+      <p>
+        Minimizing the window automatically floats the Mini Bar across Spaces (you can toggle
+        this in Settings). Press <code>⌘M</code> anytime to float or expand, or
+        <code>⌘⇧F</code> from any app to open the Menu Bar popover. Closing the window keeps the
+        timer running in the menu bar; use <code>⌘Q</code> to quit.
+      </p>
+
+      <h2>Keyboard shortcuts</h2>
+      <ul>
+        <li><code>⌘K</code> — Command Palette</li>
+        <li><code>⌘↵</code> — Start cycle or advance to next step</li>
+        <li><code>Space</code> — Pause or resume active block</li>
+        <li><code>D</code> — Park a stray thought</li>
+        <li><code>M</code> — Toggle focus sound on/off</li>
+        <li><code>B</code> — Next scene</li>
+        <li><code>1 / 2 / 3</code> — Rate cycle target during Review (Yes / Half / No)</li>
+        <li><code>⌘M</code> — Float Mini Bar</li>
+        <li><code>⌘,</code> — Settings</li>
+      </ul>
+
+      <h2>Where data is stored</h2>
+      <p>
+        Sessions, reviews, history, and preferences are saved locally at
+        <code>~/Library/Application Support/Focus Cycles/focus-cycles-data.json</code> with an
+        automatic backup file. Export anytime from Debrief or History as Markdown or CSV.
+      </p>
+    </main>
+
+    <footer class="wrap">
+      <p>© 2026 Bud Hennekes · Focus Cycles</p>
+      <p>
+        <a href="./">Overview</a> · <a href="./privacy.html">Privacy</a> ·
+        <a href="https://github.com/budhennekes/focus-cycles">GitHub</a>
+      </p>
+    </footer>
+  </body>
+</html>
